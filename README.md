@@ -1,4 +1,20 @@
-# `battery_hardware`
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:070A10,55:0B2A33,100:0FB5A0&text=battery_hardware&fontColor=E8F3F1&fontSize=46&fontAlignY=36&desc=T%C3%A9l%C3%A9m%C3%A9trie%20batterie%20INA226%20%C2%B7%20ros2_control&descAlignY=57&descSize=17&animation=fadeIn" alt="battery_hardware : Télémétrie batterie INA226 · ros2_control" width="100%" />
+
+<p>
+  <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2 Humble" />
+  <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ 17" />
+  <img src="https://img.shields.io/badge/ros2__control-hardware-0F766E?style=flat-square" alt="ros2_control hardware" />
+  <img src="https://img.shields.io/badge/Arduino-firmware-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino firmware" />
+  <img src="https://img.shields.io/badge/Licence-Apache%202.0-64748B?style=flat-square" alt="Licence Apache 2.0" />
+</p>
+
+<p><b><a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · <a href="https://github.com/lacinasidibe114-sudo">Tous mes projets</a></b></p>
+
+<sub>Boîte à outils <code>ros2_control</code> : <a href="https://github.com/lacinasidibe114-sudo/jga25_hardware">jga25_hardware</a> · <a href="https://github.com/lacinasidibe114-sudo/servo_moteur">servo_moteur</a> · <a href="https://github.com/lacinasidibe114-sudo/mpu6050_hardware">mpu6050_hardware</a> · <b>battery_hardware</b> · <a href="https://github.com/lacinasidibe114-sudo/pca_servo_hardware">pca_servo_hardware</a></sub>
+
+</div>
 
 > **Interface ROS 2 de télémétrie batterie basée sur `ros2_control`, Arduino et INA226**
 
@@ -681,3 +697,13 @@ Le fichier `LICENSE` à la racine du dépôt constitue la référence légale du
 
 - **Mainteneur :** Lacina Sidibe
 - **Dépôt :** [lacinasidibe114-sudo/battery_hardware](https://github.com/lacinasidibe114-sudo/battery_hardware)
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0FB5A0,45:0B2A33,100:070A10" width="100%" alt="" />
+
+<sub><b>Lacina Sidibé</b> · Élève-ingénieur Robotique &amp; IA · <a href="https://lacinasidibe114-sudo.github.io/lacina-portfolio/">Portfolio</a> · en recherche de PFE 2027</sub>
+
+</div>
